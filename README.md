@@ -33,7 +33,7 @@
 
 <div align="center">
 
-<img src="assets/about-rainbow.gif" width="100%" alt="MD ABU HURAYRA — developer and technology enthusiast, exploring Python, modern web technologies and building AK WORLD."/>
+<img src="assets/about-rainbow-dark.gif" width="100%" alt="MD ABU HURAYRA — developer and technology enthusiast, exploring Python, modern web technologies and building AK WORLD."/>
 
 </div>
 
