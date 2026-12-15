@@ -1,26 +1,24 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" width="100%" alt="MD ABU HURAYRA Banner"/>
+<img src="assets/profile-banner.png" width="100%" alt="MD ABU HURAYRA"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=32&duration=1800&pause=500&color=FF00FF&center=true&vCenter=true&width=800&lines=MD+ABU+HURAYRA;RAINBOW+DIGITAL+WORLD;DEVELOPER+%7C+PROGRAMMER;AI+ENTHUSIAST;CREATING+THE+FUTURE" width="100%" alt="Animated Rainbow Introduction"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:FF0080,25:7928CA,50:0070F3,75:00DFD8,100:7CFF00" width="100%"/>
+
+<img src="https://img.shields.io/badge/⚡_DEVELOPER-FF0080?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🤖_AI_ENTHUSIAST-7928CA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🚀_INNOVATOR-0070F3?style=for-the-badge"/>
+
+<img src="https://komarev.com/ghpvc/?username=abuhurayra605&style=for-the-badge&color=blueviolet&label=PROFILE+VISITORS"/>
 
 <br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=30&duration=2500&pause=700&color=00D9FF&center=true&vCenter=true&width=750&lines=MD+ABU+HURAYRA;WELCOME+TO+MY+DIGITAL+WORLD;DEVELOPER+%7C+PROGRAMMER;AI+%26+TECH+ENTHUSIAST;BUILDING+IDEAS+INTO+REALITY" alt="Animated Name"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=abuhurayra605&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
-
-<br/><br/>
 
 <a href="https://github.com/abuhurayra605">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github"/>
 </a>
 <a href="https://github.com/abuhurayra605?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-Projects-00BFFF?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://github.com/abuhurayra605/AK-WORLD">
-<img src="https://img.shields.io/badge/Featured-AK%20WORLD-8A2BE2?style=for-the-badge&logo=probot"/>
+<img src="https://img.shields.io/badge/EXPLORE-PROJECTS-00BFFF?style=for-the-badge&logo=github"/>
 </a>
 
 </div>
@@ -29,31 +27,38 @@
 
 <div align="center">
 
-## 🌈 ABOUT MY DIGITAL WORLD
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0077FF,50:7B2FF7,100:00D4FF&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&text=ABOUT%20MY%20DIGITAL%20WORLD&fontSize=23&fontColor=FFFFFF&color=0:FF0080,50:7928CA,100:0070F3&animation=twinkling" width="100%"/>
 
 </div>
 
-Hello! I'm **MD ABU HURAYRA** — a technology enthusiast exploring programming, software development and artificial intelligence.
+Hello! I'm **MD ABU HURAYRA**, a developer and technology enthusiast exploring programming, software development and artificial intelligence.
 
-- 💻 Exploring Python and software development.
-- 🌐 Learning modern web technologies.
+- 🌈 Exploring Python and software development.
+- 💎 Learning modern web technologies.
 - 🤖 Building my personal AI project — **AK WORLD**.
-- 🚀 Improving my skills through practical projects.
-- ✨ Turning creative ideas into digital experiences.
+- 🚀 Creating practical digital experiences.
+- ⚡ Learning, improving and innovating.
 
 ---
 
 <div align="center">
 
-## ⚡ TECHNOLOGY UNIVERSE
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=700&color=9B5DE5&center=true&vCenter=true&width=550&lines=CODE.+CREATE.+INNOVATE.;ALWAYS+LEARNING+NEW+TECHNOLOGIES;DREAM+%7C+BUILD+%7C+IMPROVE" alt="Technology Animation"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&text=TECHNOLOGY%20UNIVERSE&fontSize=23&fontColor=FFFFFF&color=0:00D9FF,50:7B2FF7,100:FF0080&animation=twinkling" width="100%"/>
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,linux,vscode&theme=dark" alt="Tech Stack"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=CODE+%E2%9C%A6+CREATE+%E2%9C%A6+INNOVATE;EXPLORE+NEW+TECHNOLOGIES;BUILDING+AK+WORLD" alt="Technology Animation"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,linux,vscode&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/WEB-FF0080?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-7928CA?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/GIT-00BFA6?style=for-the-badge&logo=git&logoColor=white"/>
 
 </div>
 
@@ -61,18 +66,20 @@ Hello! I'm **MD ABU HURAYRA** — a technology enthusiast exploring programming,
 
 <div align="center">
 
-## 🚀 FEATURED PROJECT
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&text=FEATURED%20PROJECT&fontSize=23&fontColor=FFFFFF&color=0:7928CA,50:FF0080,100:FFB800&animation=twinkling" width="100%"/>
+
+<br/><br/>
 
 <a href="https://github.com/abuhurayra605/AK-WORLD">
-<img src="https://img.shields.io/badge/AK%20WORLD-PERSONAL%20AI%20PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/AK%20WORLD-PERSONAL%20AI%20PROJECT-00D9FF?style=for-the-badge&logo=github"/>
 </a>
 
 ### 🤖 AK WORLD
 
-An ongoing personal AI assistant project focused on intelligent assistance, programming and useful digital experiences.
+My personal AI assistant project — exploring intelligent assistance, programming and useful digital experiences.
 
 <a href="https://github.com/abuhurayra605/AK-WORLD">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-8A2BE2?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/EXPLORE%20AK%20WORLD-8A2BE2?style=for-the-badge&logo=github"/>
 </a>
 
 </div>
@@ -81,14 +88,16 @@ An ongoing personal AI assistant project focused on intelligent assistance, prog
 
 <div align="center">
 
-## 📊 GITHUB ANALYTICS
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&text=GITHUB%20ANALYTICS&fontSize=23&fontColor=FFFFFF&color=0:0070F3,50:00D9FF,100:7928CA&animation=twinkling" width="100%"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abuhurayra605&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
+<br/><br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abuhurayra605&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abuhurayra605&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/><br/>
 
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=abuhurayra605&theme=tokyonight&hide_border=true"/>
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=abuhurayra605&theme=tokyonight&hide_border=true"/>
 
 <br/><br/>
 
@@ -100,13 +109,15 @@ An ongoing personal AI assistant project focused on intelligent assistance, prog
 
 <div align="center">
 
-## 🌌 CONTRIBUTION ACTIVITY
-
-<img src="https://raw.githubusercontent.com/abuhurayra605/abuhurayra605/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated Contribution Snake"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&text=CONTRIBUTION%20UNIVERSE&fontSize=23&fontColor=FFFFFF&color=0:FF0080,50:0070F3,100:00DFD8&animation=twinkling" width="100%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abuhurayra605&bg_color=0d1117&color=00d9ff&line=8a2be2&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
+<img src="https://raw.githubusercontent.com/abuhurayra605/abuhurayra605/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abuhurayra605&bg_color=0d1117&color=00d9ff&line=ff00ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph"/>
 
 </div>
 
@@ -114,18 +125,20 @@ An ongoing personal AI assistant project focused on intelligent assistance, prog
 
 <div align="center">
 
-## 💎 CONNECT WITH ME
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&text=CONNECT%20WITH%20ME&fontSize=23&fontColor=FFFFFF&color=0:00DFD8,50:7928CA,100:FF0080&animation=twinkling" width="100%"/>
+
+<br/><br/>
 
 <a href="https://github.com/abuhurayra605">
-<img src="https://img.shields.io/badge/GitHub-MD%20ABU%20HURAYRA-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-MD%20ABU%20HURAYRA-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=THANKS+FOR+VISITING!;KEEP+LEARNING.+KEEP+BUILDING.;THE+FUTURE+IS+BUILT+WITH+CODE." alt="Closing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=21&duration=2000&pause=500&color=FF00FF&center=true&vCenter=true&width=700&lines=THANKS+FOR+VISITING;KEEP+LEARNING;KEEP+BUILDING;THE+FUTURE+IS+BUILT+WITH+CODE" alt="Animated Footer Text"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,40:7B2FF7,100:00D4FF&height=150&section=footer&animation=twinkling" width="100%" alt="Animated Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,25:7928CA,50:0070F3,75:00DFD8,100:7CFF00&height=160&section=footer&animation=twinkling" width="100%"/>
 
 </div>
