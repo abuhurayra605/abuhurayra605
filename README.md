@@ -103,6 +103,15 @@
   <b>Built with HTML, CSS and JavaScript</b>
 </p>
 
+<p align="center">
+  <a href="https://akworldbd.netlify.app/">
+    <img src="https://img.shields.io/badge/LIVE%20WEBSITE-00C9FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://github.com/abuhurayra605/AK-WORLD-Showcase">
+    <img src="https://img.shields.io/badge/PUBLIC%20SHOWCASE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
 <a href="https://github.com/abuhurayra605/AK-WORLD">
 <img src="https://img.shields.io/badge/VIEW%20AK%20WORLD%20PROJECT-8A2BE2?style=for-the-badge&logo=github"/>
 </a>
