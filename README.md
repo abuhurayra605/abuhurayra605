@@ -103,7 +103,7 @@
 
 <br/><br/>
 
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=abuhurayra605&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+<img width="95%" src="https://gitshine.com/trophy??username=abuhurayra605&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1"/>
 
 </div>
 
@@ -123,7 +123,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abuhurayra605&bg_color=0d1117&color=00d9ff&line=ff00ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph"/>
+<img src="https://gitshine.com/graph?username=abuhurayra605&bg_color=0d1117&color=00d9ff&line=ff00ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph"/>
 
 </div>
 
