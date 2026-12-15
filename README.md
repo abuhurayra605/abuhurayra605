@@ -47,7 +47,7 @@ Hello! I'm **MD ABU HURAYRA**, a developer and technology enthusiast exploring p
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2000&pause=500&color=00D9FF&center=true&vCenter=true&width=600&lines=CODE+%E2%9C%A6+CREATE+%E2%9C%A6+INNOVATE;EXPLORE+NEW+TECHNOLOGIES;BUILDING+AK+WORLD" alt="Technology Animation"/>
+<img src="assets/rainbow-motto.gif" width="100%" alt="Animated Rainbow Motto"/>
 
 <br/><br/>
 
