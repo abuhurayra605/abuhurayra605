@@ -31,13 +31,11 @@
 
 </div>
 
-Hello! I'm **MD ABU HURAYRA**, a developer and technology enthusiast exploring programming, software development and artificial intelligence.
+<div align="center">
 
-- 🌈 Exploring Python and software development.
-- 💎 Learning modern web technologies.
-- 🤖 Building my personal AI project — **AK WORLD**.
-- 🚀 Creating practical digital experiences.
-- ⚡ Learning, improving and innovating.
+<img src="assets/about-rainbow.gif" width="100%" alt="MD ABU HURAYRA — developer and technology enthusiast, exploring Python, modern web technologies and building AK WORLD."/>
+
+</div>
 
 ---
 
