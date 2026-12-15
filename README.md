@@ -76,19 +76,35 @@
 <br/><br/>
 
 <a href="https://github.com/abuhurayra605/AK-WORLD">
-<img src="https://img.shields.io/badge/AK%20WORLD-PERSONAL%20AI%20PROJECT-00D9FF?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/AK%20WORLD-WEB%20DEVELOPMENT%20PROJECT-00D9FF?style=for-the-badge&logo=github"/>
 </a>
 
-### 🤖 AK WORLD
+### 🌐 AK WORLD — DIGITAL PORTFOLIO & WEBSITE MARKETPLACE
 
 <div align="center">
 
-<img src="assets/ak-world-animation.gif" width="100%" alt="AK WORLD — My Personal AI Assistant Project, Intelligent Assistance, Programming and Useful Digital Experiences."/>
+<img src="assets/ak-world-animation.gif" width="100%" alt="AK WORLD — A modern digital portfolio and website marketplace, designed and developed by MD ABU HURAYRA."/>
 
 </div>
 
+<p align="center">
+  A modern digital experience featuring a professional portfolio,
+  website marketplace and interactive website pages.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PORTFOLIO-00D9FF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/WEB%20MARKETPLACE-7928CA?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ADMIN%20STUDIO-FF0080?style=flat-square"/>
+  <img src="https://img.shields.io/badge/RESPONSIVE%20DESIGN-00BFA6?style=flat-square"/>
+</p>
+
+<p align="center">
+  <b>Built with HTML, CSS and JavaScript</b>
+</p>
+
 <a href="https://github.com/abuhurayra605/AK-WORLD">
-<img src="https://img.shields.io/badge/EXPLORE%20AK%20WORLD-8A2BE2?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/VIEW%20AK%20WORLD%20PROJECT-8A2BE2?style=for-the-badge&logo=github"/>
 </a>
 
 </div>
