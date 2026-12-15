@@ -74,7 +74,11 @@
 
 ### 🤖 AK WORLD
 
-My personal AI assistant project — exploring intelligent assistance, programming and useful digital experiences.
+<div align="center">
+
+<img src="assets/ak-world-animation.gif" width="100%" alt="AK WORLD — My Personal AI Assistant Project, Intelligent Assistance, Programming and Useful Digital Experiences."/>
+
+</div>
 
 <a href="https://github.com/abuhurayra605/AK-WORLD">
 <img src="https://img.shields.io/badge/EXPLORE%20AK%20WORLD-8A2BE2?style=for-the-badge&logo=github"/>
