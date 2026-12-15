@@ -2,7 +2,14 @@
 
 <img src="assets/profile-banner.png" width="100%" alt="MD ABU HURAYRA"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=32&duration=1800&pause=500&color=FF00FF&center=true&vCenter=true&width=800&lines=MD+ABU+HURAYRA;RAINBOW+DIGITAL+WORLD;DEVELOPER+%7C+PROGRAMMER;AI+ENTHUSIAST;CREATING+THE+FUTURE" width="100%" alt="Animated Rainbow Introduction"/>
+<div align="center">
+<img src="assets/profile-photo.webp"
+     width="140"
+     alt="MD ABU HURAYRA — Profile Photo"/>
+</div>
+
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=32&duration=1800&pause=500&color=FF00FF&center=true&vCenter=true&width=800&lines=MD+ABU+HURAYRA;AI+%26+PYTHON+DEVELOPER;OPEN+SOURCE+ENTHUSIAST;BUILDING+AK+WORLD;WEB+DEVELOPMENT;AUTOMATION+%26+INNOVATION" width="100%" alt="Animated Rainbow Introduction"/>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=5&color=0:FF0080,25:7928CA,50:0070F3,75:00DFD8,100:7CFF00" width="100%"/>
 
@@ -103,7 +110,7 @@
 
 <br/><br/>
 
-<img width="95%" src="https://gitshine.com/trophy??username=abuhurayra605&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1"/>
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=abuhurayra605&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1"/>
 
 </div>
 
